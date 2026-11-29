@@ -1,15 +1,15 @@
-# Clientus Hotels — Riservazioni flessibili
+# Clientus Hotels — Riservazioni flessibili e tariffe dinamiche
 
 Status: implementation specification, not an active marketplace product.
 Proposed stable key: hotels_flexible_reservations.
-Monthly price: CHF 3 per structure. Annual price proposal: CHF 30, pending confirmation.
+Monthly price: CHF 10 per structure. Annual price proposal: CHF 100, pending confirmation.
 No additional Clientus per-booking commission for this module. External payment provider fees separate.
 
 ## Core
 Standard reservations, availability, basic seasonal rates and on-site payment.
 
 ## Premium
-Multiple rate plans, refundable/non-refundable rates, fixed or percentage deposits, full payment, configurable due dates, quotes with expiry, graduated cancellation refunds, no-show and early departure penalties, reminders, room/season applicability, exceptional refunds, accepted policy history.
+Occupancy-based dynamic pricing, seasonal minimum/base/maximum rates, last-room adjustments, automatic/approval/manual pricing modes, multiple rate plans, refundable/non-refundable rates, fixed or percentage deposits, full payment, configurable due dates, quotes with expiry, graduated cancellation refunds, no-show and early departure penalties, reminders, room/season applicability, exceptional refunds, accepted policy history.
 
 ## Integration requirements
 Use existing marketplace entitlement and billing infrastructure; do not introduce a parallel subscription system. Check entitlement server-side for premium configuration and new bookings, scoped to the structure. Preserve accepted policy snapshots and servicing of existing reservations after cancellation of the module. Never change historical booking conditions retroactively.
